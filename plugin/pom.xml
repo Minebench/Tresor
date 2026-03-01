@@ -75,6 +75,14 @@
             <version>${project.version}</version>
             <scope>compile</scope>
         </dependency>
+        <!-- placeholders -->
+        <dependency>
+            <groupId>de.minebench.tresor.providers</groupId>
+            <artifactId>placeholderapi</artifactId>
+            <version>${project.version}</version>
+            <scope>compile</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
